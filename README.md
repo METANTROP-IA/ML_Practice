@@ -27,14 +27,43 @@ Mantén los `.bat`, `ML.ipynb` y la carpeta `ML` juntos: el cuaderno lee los dat
 
 ## Instalación manual (Linux, macOS)
 
-Con [Miniforge](https://github.com/conda-forge/miniforge) instalado, desde la carpeta del repositorio:
+# Instalar Git
+winget install -e --id Git.Git
 
-```bash
-conda create -n entorno_hcia_ai python=3.10 -y
+# Clonar Repositorio
+git clone https://github.com/METANTROP-IA/ML_Practice
+
+# Instalar Miniforge (luego abre "Miniforge Prompt" desde Inicio)
+winget install CondaForge.Miniforge3
+
+# Crear un entorno con Python 3.10
+conda create -n entorno_hcia_ai python=3.10
+
+# Ver todos los entornos
+conda env list
+
+# Activar el entorno
 conda activate entorno_hcia_ai
-pip install matplotlib scikit-learn numpy pandas pydotplus easydict
-conda install python-graphviz jupyter notebook -y
+
+# Verificar version de Python
+python --version
+
+# Instalar paquetes de Python (con el entorno activado)
+pip install matplotlib
+pip install scikit-learn
+pip install numpy
+pip install pandas
+pip install pydotplus
+conda install python-GraphViz
+pip install easydict
+pip install pandas
+
+# Instalar y ejecutar Jupyter Notebook
+conda install jupyter notebook
 jupyter notebook
+
+# Desactivar el entorno
+conda deactivate
 ```
 
 ## Créditos
