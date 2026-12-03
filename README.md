@@ -39,7 +39,7 @@ El cuaderno funciona en cualquier sistema con Python 3.10; los scripts `.bat` so
 1. Descarga el repositorio con **Code > Download ZIP** y descomprímelo, o clónalo:
 
    ```
-   git clone https://github.com/TU_USUARIO/ML_Practice.git
+   git clone https://github.com/METANTROP-IA/ML_Practice.git
    ```
 
 2. Haz doble clic en **`01_Instalar_Entorno.bat`**. Hace lo siguiente:
